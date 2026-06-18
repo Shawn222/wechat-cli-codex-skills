@@ -25,8 +25,8 @@ If there are multiple likely contacts, ask the user which one to analyze.
 2. Gather enough data. For large Windows analyses, prefer the fast raw SQLite extractor. It reuses wechat-cli's config and decrypted databases, reads text messages directly from SQLite, and avoids slow per-message XML/media formatting:
 
 ```powershell
-D:\miniconda3\envs\env\python.exe C:\Users\lenovo\.codex\skills\wechat-mbti-chat-analysis\scripts\fast_extract_chat.py --chat "好友名" --limit 50000 --output work/wechat-mbti-report/messages.jsonl
-python C:\Users\lenovo\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py work/wechat-mbti-report/messages.jsonl --contact-name "好友名" --sample-ratio 0.05 --output-dir work/wechat-mbti-report
+python %USERPROFILE%\.codex\skills\wechat-mbti-chat-analysis\scripts\fast_extract_chat.py --chat "好友名" --limit 50000 --output work/wechat-mbti-report/messages.jsonl
+python %USERPROFILE%\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py work/wechat-mbti-report/messages.jsonl --contact-name "好友名" --sample-ratio 0.05 --output-dir work/wechat-mbti-report
 ```
 
 Use `fast_extract_chat.py --decompress` only if raw text is unreadable; it is much slower. In observed Windows testing, raw SQLite extraction collected about 20k text messages in a few seconds, while `wechat-cli history/export` could stall above a few hundred messages because it performs full per-message formatting.
@@ -49,14 +49,14 @@ Fallback to direct paginated fetching when the fast extractor cannot import the 
 wechat-cli stats "好友名"
 wechat-cli history "好友名" --limit 500
 wechat-cli history "好友名" --limit 500 --offset 500
-python C:\Users\lenovo\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py --chat "好友名" --contact-name "好友名" --sender "好友名" --page-size 500 --max-pages 100 --max-messages 50000 --output-dir work/wechat-mbti-report
+python %USERPROFILE%\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py --chat "好友名" --contact-name "好友名" --sender "好友名" --page-size 500 --max-pages 100 --max-messages 50000 --output-dir work/wechat-mbti-report
 ```
 
 Use time windows when the user specifies a period:
 
 ```powershell
 wechat-cli history "好友名" --start-time "2026-01-01" --end-time "2026-06-01" --limit 1000
-python C:\Users\lenovo\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py --chat "好友名" --contact-name "好友名" --sender "好友名" --start-time "2026-01-01" --end-time "2026-06-01" --output-dir work/wechat-mbti-report
+python %USERPROFILE%\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py --chat "好友名" --contact-name "好友名" --sender "好友名" --start-time "2026-01-01" --end-time "2026-06-01" --output-dir work/wechat-mbti-report
 ```
 
 For a deeper run, export to a local working file:
@@ -68,7 +68,7 @@ wechat-cli export "好友名" --format markdown --limit 3000 --output work/chat-
 3. Generate charts and a draft MBTI report from the export:
 
 ```powershell
-python C:\Users\lenovo\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py work/chat-export.md --contact-name "好友名" --sender "好友名" --output-dir work/wechat-mbti-report
+python %USERPROFILE%\.codex\skills\wechat-mbti-chat-analysis\scripts\analyze_chat.py work/chat-export.md --contact-name "好友名" --sender "好友名" --output-dir work/wechat-mbti-report
 ```
 
 The script writes `report.md`, `stats.svg`, `sample.md`, `llm_context.md`, `analysis.json`, and `messages.json` when fetching directly from `wechat-cli`. Use `llm_context.md` as the evidence pack for a second-pass LLM analysis, then polish `report.md` into the final answer.
@@ -78,8 +78,8 @@ The script writes `report.md`, `stats.svg`, `sample.md`, `llm_context.md`, `anal
 Use the sampler when you have exported JSON/text/markdown:
 
 ```powershell
-python C:\Users\lenovo\.codex\skills\wechat-mbti-chat-analysis\scripts\sample_chat.py work/chat-export.md --max-samples 80 --output work/chat-sample.md
-python C:\Users\lenovo\.codex\skills\wechat-mbti-chat-analysis\scripts\sample_chat.py work/chat-export.md --sender "好友名" --max-samples 80 --output work/chat-sample.md
+python %USERPROFILE%\.codex\skills\wechat-mbti-chat-analysis\scripts\sample_chat.py work/chat-export.md --max-samples 80 --output work/chat-sample.md
+python %USERPROFILE%\.codex\skills\wechat-mbti-chat-analysis\scripts\sample_chat.py work/chat-export.md --sender "好友名" --max-samples 80 --output work/chat-sample.md
 ```
 
 5. Analyze with the rubric in `references/mbti-chat-rubric.md`.
@@ -124,3 +124,4 @@ Use this structure:
 - Do not over-interpret silence, delayed replies, emojis, or message length without cross-checking context.
 - Avoid clinical labels and sensitive inferences unrelated to the user's request.
 - Keep direct quotations short and only include them when they materially support a point.
+

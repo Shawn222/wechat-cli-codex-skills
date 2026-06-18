@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="1360" viewBox="0 0 1120 1360">
+<style>
+  .title { font: 700 28px Arial, sans-serif; fill: #1f2937; }
+  .subtitle { font: 14px Arial, sans-serif; fill: #6b7280; }
+  .section { font: 700 18px Arial, sans-serif; fill: #111827; }
+  .metric { font: 700 24px Arial, sans-serif; fill: #111827; }
+  .label { font: 13px Arial, sans-serif; fill: #4b5563; }
+  .axis { font: 11px Arial, sans-serif; fill: #6b7280; }
+  .panel { fill: #f9fafb; stroke: #e5e7eb; rx: 8; }
+</style>
+<rect width="1120" height="1360" fill="#ffffff"/>
+<text x="40" y="50" class="title">匿名好友 聊天统计图</text>
+<text x="40" y="76" class="subtitle">演示数据：真实结构，已去除姓名、原文和可识别主题</text>
+
+<rect x="40" y="110" width="250" height="100" class="panel"/>
+<text x="60" y="148" class="metric">27271</text>
+<text x="60" y="178" class="label">口语化文本消息</text>
+
+<rect x="310" y="110" width="250" height="100" class="panel"/>
+<text x="330" y="148" class="metric">656</text>
+<text x="330" y="178" class="label">抽样消息</text>
+
+<rect x="580" y="110" width="250" height="100" class="panel"/>
+<text x="600" y="148" class="metric">711</text>
+<text x="600" y="178" class="label">活跃天数</text>
+
+<rect x="850" y="110" width="230" height="100" class="panel"/>
+<text x="870" y="148" class="metric">5.65</text>
+<text x="870" y="178" class="label">平均字数/条</text>
+
+<rect x="40" y="225" width="250" height="92" class="panel"/>
+<text x="60" y="258" class="metric">1665</text>
+<text x="60" y="288" class="label">30分钟会话数</text>
+
+<rect x="310" y="225" width="250" height="92" class="panel"/>
+<text x="330" y="258" class="metric">4</text>
+<text x="330" y="288" class="label">中位字数/条</text>
+
+<rect x="580" y="225" width="250" height="92" class="panel"/>
+<text x="600" y="258" class="metric">0.07</text>
+<text x="600" y="288" class="label">对方问句占比</text>
+
+<rect x="850" y="225" width="230" height="92" class="panel"/>
+<text x="870" y="258" class="metric">0.05</text>
+<text x="870" y="288" class="label">对方表情占比</text>
+
+<rect x="40" y="350" width="500" height="220" class="panel"/>
+<text x="60" y="384" class="section">双方发言数量</text>
+<rect x="70" y="430" width="210" height="90" fill="#2563eb" rx="3"/>
+<text x="175" y="544" text-anchor="middle" class="axis">我</text>
+<text x="175" y="420" text-anchor="middle" class="axis">14030</text>
+<rect x="315" y="438" width="198" height="82" fill="#2563eb" rx="3"/>
+<text x="414" y="544" text-anchor="middle" class="axis">匿名好友</text>
+<text x="414" y="428" text-anchor="middle" class="axis">13241</text>
+
+<rect x="580" y="350" width="500" height="220" class="panel"/>
+<text x="600" y="384" class="section">24小时活跃分布</text>
+<rect x="610" y="505" width="12" height="15" fill="#059669" rx="3"/>
+<rect x="642" y="490" width="12" height="30" fill="#059669" rx="3"/>
+<rect x="674" y="468" width="12" height="52" fill="#059669" rx="3"/>
+<rect x="706" y="438" width="12" height="82" fill="#059669" rx="3"/>
+<rect x="738" y="415" width="12" height="105" fill="#059669" rx="3"/>
+<rect x="770" y="427" width="12" height="93" fill="#059669" rx="3"/>
+<rect x="802" y="452" width="12" height="68" fill="#059669" rx="3"/>
+<rect x="834" y="472" width="12" height="48" fill="#059669" rx="3"/>
+<rect x="866" y="496" width="12" height="24" fill="#059669" rx="3"/>
+<text x="616" y="544" text-anchor="middle" class="axis">16时</text>
+<text x="680" y="544" text-anchor="middle" class="axis">18时</text>
+<text x="744" y="544" text-anchor="middle" class="axis">20时</text>
+<text x="808" y="544" text-anchor="middle" class="axis">22时</text>
+
+<rect x="40" y="610" width="500" height="220" class="panel"/>
+<text x="60" y="644" class="section">星期活跃分布</text>
+<rect x="90" y="702" width="45" height="78" fill="#d97706" rx="3"/>
+<rect x="145" y="686" width="45" height="94" fill="#d97706" rx="3"/>
+<rect x="200" y="675" width="45" height="105" fill="#d97706" rx="3"/>
+<rect x="255" y="705" width="45" height="75" fill="#d97706" rx="3"/>
+<rect x="310" y="692" width="45" height="88" fill="#d97706" rx="3"/>
+<rect x="365" y="718" width="45" height="62" fill="#d97706" rx="3"/>
+<rect x="420" y="710" width="45" height="70" fill="#d97706" rx="3"/>
+<text x="112" y="803" text-anchor="middle" class="axis">周一</text>
+<text x="222" y="803" text-anchor="middle" class="axis">周三</text>
+<text x="332" y="803" text-anchor="middle" class="axis">周五</text>
+<text x="442" y="803" text-anchor="middle" class="axis">周日</text>
+
+<rect x="580" y="610" width="500" height="220" class="panel"/>
+<text x="600" y="644" class="section">消息长度分布</text>
+<rect x="635" y="675" width="42" height="105" fill="#7c3aed" rx="3"/>
+<rect x="700" y="715" width="42" height="65" fill="#7c3aed" rx="3"/>
+<rect x="765" y="752" width="42" height="28" fill="#7c3aed" rx="3"/>
+<rect x="830" y="772" width="42" height="8" fill="#7c3aed" rx="3"/>
+<text x="656" y="803" text-anchor="middle" class="axis">1-5字</text>
+<text x="721" y="803" text-anchor="middle" class="axis">6-15字</text>
+<text x="786" y="803" text-anchor="middle" class="axis">16-30字</text>
+<text x="851" y="803" text-anchor="middle" class="axis">31字+</text>
+
+<rect x="40" y="870" width="500" height="190" class="panel"/>
+<text x="60" y="904" class="section">会话发起次数</text>
+<rect x="70" y="945" width="188" height="70" fill="#0f766e" rx="3"/>
+<text x="164" y="1038" text-anchor="middle" class="axis">我</text>
+<rect x="315" y="932" width="205" height="83" fill="#0f766e" rx="3"/>
+<text x="417" y="1038" text-anchor="middle" class="axis">匿名好友</text>
+
+<rect x="580" y="870" width="500" height="190" class="panel"/>
+<text x="600" y="904" class="section">跨人回复中位分钟</text>
+<text x="610" y="946" class="axis">匿名好友</text>
+<rect x="705" y="934" width="175" height="14" fill="#be123c" rx="3"/>
+<text x="890" y="946" class="axis">0.18</text>
+<text x="610" y="978" class="axis">我</text>
+<rect x="705" y="966" width="242" height="14" fill="#be123c" rx="3"/>
+<text x="957" y="978" class="axis">0.25</text>
+
+<rect x="40" y="1100" width="500" height="190" class="panel"/>
+<text x="60" y="1134" class="section">对方主题信号</text>
+<text x="60" y="1174" class="axis">主题A</text><rect x="155" y="1162" width="300" height="14" fill="#9333ea" rx="3"/>
+<text x="60" y="1204" class="axis">主题B</text><rect x="155" y="1192" width="135" height="14" fill="#9333ea" rx="3"/>
+<text x="60" y="1234" class="axis">主题C</text><rect x="155" y="1222" width="112" height="14" fill="#9333ea" rx="3"/>
+<text x="60" y="1264" class="axis">主题D</text><rect x="155" y="1252" width="80" height="14" fill="#9333ea" rx="3"/>
+
+<rect x="580" y="1100" width="500" height="190" class="panel"/>
+<text x="600" y="1134" class="section">近12个月消息趋势</text>
+<rect x="610" y="1220" width="20" height="45" fill="#ea580c" rx="3"/>
+<rect x="645" y="1195" width="20" height="70" fill="#ea580c" rx="3"/>
+<rect x="680" y="1175" width="20" height="90" fill="#ea580c" rx="3"/>
+<rect x="715" y="1160" width="20" height="105" fill="#ea580c" rx="3"/>
+<rect x="750" y="1205" width="20" height="60" fill="#ea580c" rx="3"/>
+<rect x="785" y="1188" width="20" height="77" fill="#ea580c" rx="3"/>
+<rect x="820" y="1215" width="20" height="50" fill="#ea580c" rx="3"/>
+<rect x="855" y="1232" width="20" height="33" fill="#ea580c" rx="3"/>
+<text x="620" y="1288" text-anchor="middle" class="axis">M1</text>
+<text x="690" y="1288" text-anchor="middle" class="axis">M3</text>
+<text x="760" y="1288" text-anchor="middle" class="axis">M5</text>
+<text x="830" y="1288" text-anchor="middle" class="axis">M7</text>
+</svg>
+

@@ -34,7 +34,7 @@ where.exe wechat-cli
 If `where.exe wechat-cli` does not find the command, search common Python environments and call the executable by full path:
 
 ```powershell
-Get-ChildItem -Path C:\Users\$env:USERNAME\AppData\Local\Programs\Python,C:\Users\$env:USERNAME\AppData\Roaming\Python,D:\miniconda3 -Recurse -Filter wechat-cli* -ErrorAction SilentlyContinue
+Get-ChildItem -Path C:\Users\$env:USERNAME\AppData\Local\Programs\Python,C:\Users\$env:USERNAME\AppData\Roaming\Python,%USERPROFILE%\miniconda3 -Recurse -Filter wechat-cli* -ErrorAction SilentlyContinue
 ```
 
 If a previous npm install left a broken launcher such as `Cannot find module '@canghe_ai/wechat-cli-win32-x64/package.json'`, remove the npm package and use the pip executable:
@@ -91,3 +91,4 @@ wechat-cli export "好友名" --format markdown --limit 1000
 - Only read/query/export data needed for the user's request.
 - Explain that `wechat-cli` is read-only and works against local WeChat data.
 - If initialization fails because WeChat is not running or the account is ambiguous, ask the user to open/login WeChat or choose the active account.
+

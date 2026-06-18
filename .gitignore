@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Generated analysis outputs
+outputs/
+wechat-mbti-report/
+raw-wechat-cli/
+messages.json
+messages.jsonl
+analysis.json
+sample.md
+llm_context.md
+stats.svg
+report.md
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

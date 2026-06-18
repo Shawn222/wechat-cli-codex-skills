@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat MBTI Chat Analysis"
+  short_description: "Generate WeChat chat charts and an MBTI-style friend report"
+  default_prompt: "Use $wechat-mbti-chat-analysis to generate chat statistics charts and an MBTI-informed report for a specified WeChat friend."

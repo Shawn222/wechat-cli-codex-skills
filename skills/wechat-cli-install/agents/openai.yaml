@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeChat CLI Install"
+  short_description: "Install and initialize wechat-cli for local WeChat analysis"
+  default_prompt: "Use $wechat-cli-install to install and initialize wechat-cli before analyzing local WeChat chat records."
